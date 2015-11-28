@@ -8,3 +8,11 @@ The links in this section contain details and ideas for the development of the c
 [[First Steps]] - Basic details of first steps to be taken
 
 ## Useful notes
+
+Useful tools
+* mpi4py
+
+Worth exploring (how much of the compute intense work can we do 'in' python):
+
+* numba
+* pythran
